@@ -1,4 +1,4 @@
-# SENTRIX — Network Operations & Diagnostics Dashboard
+# SENTRIX - Network Operations & Diagnostics Dashboard
 
 SENTRIX is a local web-based dashboard for viewing network interface information and performing connectivity diagnostics. It brings selected network information, ping testing, and diagnostic event history into one interface.
 
